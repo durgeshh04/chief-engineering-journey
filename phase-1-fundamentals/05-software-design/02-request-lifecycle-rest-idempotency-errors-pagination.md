@@ -1,4 +1,4 @@
-# Chapter 4, Topics 7 to 11: Request Lifecycle and API Reliability (Corrected)
+# Chapter 5, Topics 7 to 11: Request Lifecycle and API Reliability (Corrected)
 
 These ideas work in any language or framework. Framework names (like NestJS) appear only in the table at the end.
 
@@ -234,6 +234,7 @@ WHERE deleted_at IS NULL;
 ```
 
   Because the query filters out soft-deleted rows, a partial index like this one matches it. Check with `EXPLAIN ANALYZE` that the planner really uses it.
+
 - **Why it wins at scale:** it jumps straight to the bookmark, so page 50,000 is as fast as page 1, and new rows don't shift your place.
 - **Cost:** no "jump to page 12", and no cheap exact total.
 
