@@ -1,4 +1,4 @@
-# Chapter 5, Topics 1 and 2: Docker and Containers
+# Chapter 6, Topics 1 and 2: Docker and Containers
 
 Simple words, short examples. Where a detail may have changed, it is marked **(verify)**.
 

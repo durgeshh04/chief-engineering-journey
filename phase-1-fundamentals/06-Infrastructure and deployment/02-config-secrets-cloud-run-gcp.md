@@ -1,4 +1,4 @@
-# Chapter 5, Topics 3 and 4: Configuration, Secrets, Cloud Run, and GCP
+# Chapter 6, Topics 3 and 4: Configuration, Secrets, Cloud Run, and GCP
 
 Simple words. GCP products change often, so anything that may have changed is marked **(verify)**. Check the current Google Cloud docs before you rely on a limit or setting name.
 

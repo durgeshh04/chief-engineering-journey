@@ -1,4 +1,4 @@
-# Chapter 4, Topics 7 (NestJS part), 12, 13, 14, 15
+# Chapter 5, Topics 7 (NestJS part), 12, 13, 14, 15
 
 Topic 7 is the only NestJS-specific topic here. Everything else works in any language or framework.
 
